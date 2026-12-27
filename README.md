@@ -4,6 +4,12 @@ Adaptador que faz a **demo** de Demon's Souls (port des-vita, formato PortMaster
 
 > **Este repositório não contém o jogo.** Você precisa já ter o pacote do port. Aqui estão só o adaptador e o código dele.
 
+## Vídeo
+
+Rodando no ArkOS original, com o contador em 30 FPS:
+
+https://github.com/user-attachments/assets/7f75222d-157c-4536-8ee6-c12a0170329f
+
 ## Para quem serve
 
 Para quem abre o jogo no ArkOS e ele fecha com este erro:
@@ -68,7 +74,7 @@ O sistema e os arquivos do jogo não são alterados.
 ## Limites
 
 - O pacote do port é só uma demo: criação de personagem, tutorial, Vanguard e Dragon God.
-- A imagem usa um modo que copia cada quadro, o que custa desempenho. Ainda não há medição de FPS.
+- No trecho do tutorial mostrado no vídeo, o contador ficou em 30 a 31 FPS, com o limite original de 30. Lutas e chefes ainda não foram medidos.
 - Podem faltar efeitos ou objetos na tela.
 
 ## Como funciona
