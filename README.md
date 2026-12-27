@@ -32,10 +32,10 @@ ports/
 ```
 
 ### 2. Baixe o adaptador
-Baixe o arquivo [`Demons Souls TESTE v2.sh`](Demons%20Souls%20TESTE%20v2.sh): abra-o aqui no GitHub e clique em **Download raw file**. Não copie e cole o texto, porque a biblioteca está embutida nele.
+Baixe o **[ADAPTADOR-DEMONS-SOULS-R36S-v2.zip](https://github.com/jhowrob-cyber/demons-souls-r36s-sistema-original/releases/latest)** na página de releases e extraia no PC. Dentro vêm o `Demons Souls TESTE v2.sh` e este tutorial em texto.
 
 ### 3. Copie para o R36S
-Ponha esse arquivo na mesma pasta `ports`, ao lado de `Demon's Souls.sh`. Pode ser pelo cartão no PC ou pelo gerenciador de arquivos no navegador.
+Ponha o `Demons Souls TESTE v2.sh` na mesma pasta `ports`, ao lado de `Demon's Souls.sh`. Pode ser pelo cartão no PC ou pelo gerenciador de arquivos no navegador.
 
 ### 4. Abra o jogo
 1. No R36S, atualize a lista de jogos ou reinicie.
